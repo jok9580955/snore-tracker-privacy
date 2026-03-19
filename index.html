@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>睡眠与鼾声记录 - 版权与隐私政策</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;600;700&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #0a0f1e, #101838, #0d1230);
+            color: #c8cfe0;
+            min-height: 100vh;
+            line-height: 1.8;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background: radial-gradient(ellipse at center top, rgba(90, 120, 255, 0.15), transparent 70%);
+        }
+
+        .hero .icon {
+            width: 100px;
+            height: 100px;
+            border-radius: 22px;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 30px rgba(90, 120, 255, 0.3);
+        }
+
+        .hero h1 {
+            font-size: 2em;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+
+        .hero .subtitle {
+            font-size: 1em;
+            color: #8892b0;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 20px 24px 60px;
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 16px;
+            padding: 28px 28px;
+            margin-bottom: 20px;
+            backdrop-filter: blur(10px);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .section:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .section h2 {
+            font-size: 1.25em;
+            font-weight: 600;
+            color: #e0e6ff;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section h2 .emoji {
+            font-size: 1.3em;
+        }
+
+        .section p, .section li {
+            font-size: 0.95em;
+            color: #a0aac0;
+            margin-bottom: 10px;
+        }
+
+        .section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .section ul li {
+            position: relative;
+            padding-left: 22px;
+            margin-bottom: 8px;
+        }
+
+        .section ul li::before {
+            content: "✦";
+            position: absolute;
+            left: 0;
+            color: #6c7bff;
+            font-size: 0.8em;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(90, 120, 255, 0.1), rgba(120, 80, 255, 0.08));
+            border: 1px solid rgba(90, 120, 255, 0.2);
+            border-radius: 12px;
+            padding: 18px 22px;
+            margin-top: 12px;
+        }
+
+        .highlight-box p {
+            color: #b0baff;
+            font-size: 0.9em;
+            margin-bottom: 0;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 20px 30px;
+            color: #4a5270;
+            font-size: 0.85em;
+        }
+
+        .footer a {
+            color: #6c7bff;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(90, 200, 120, 0.15);
+            color: #70d98a;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.78em;
+            font-weight: 600;
+            margin-left: 8px;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 1.5em; }
+            .section { padding: 20px; }
+            .container { padding: 16px 16px 40px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <h1>睡眠与鼾声记录</h1>
+    <p class="subtitle">版权声明与隐私政策</p>
+</div>
+
+<div class="container">
+
+    <div class="section">
+        <h2><span class="emoji">🔒</span> 隐私政策 <span class="badge">零数据收集</span></h2>
+        <p>我们高度重视您的个人隐私。本应用遵循以下隐私原则：</p>
+        <ul>
+            <li>所有的音频录制与声音分析均在您的 iPhone 本地运行，<strong>绝不上传至任何服务器</strong>。</li>
+            <li>我们不收集、不存储、不分享您的任何个人数据。</li>
+            <li>应用内不包含任何广告代码、第三方追踪器或分析工具。</li>
+            <li>健康数据（血氧、睡眠阶段）仅从 Apple Health 本地读取，用于界面展示，不会外传。</li>
+            <li>您可以随时在应用内「设置」页面清除所有本地数据。</li>
+        </ul>
+        <div class="highlight-box">
+            <p>💡 简而言之：您的卧室录音和睡眠数据完全属于您个人，永远不会离开您的设备。</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2><span class="emoji">🎙️</span> 权限使用说明</h2>
+        <ul>
+            <li><strong>麦克风权限：</strong>用于夜间录音并通过 AI 模型分析鼾声、梦话等声音事件。</li>
+            <li><strong>Apple Health 权限：</strong>可选，用于读取您的睡眠阶段和血氧数据，以便更精准地评估打鼾影响。</li>
+        </ul>
+        <p>以上权限均需您手动授权，您可以随时在 iOS 系统「设置」中撤销。</p>
+    </div>
+
+    <div class="section">
+        <h2><span class="emoji">©️</span> 版权声明</h2>
+        <p>© 2026 coco chen. 保留所有权利。</p>
+        <ul>
+            <li>应用名称「睡眠与鼾声记录」及其图标、界面设计均受版权法保护。</li>
+            <li>应用内使用的声音分类模型由 Apple SoundAnalysis 框架提供。</li>
+            <li>未经书面许可，不得复制、修改或分发本应用的任何部分。</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2><span class="emoji">📧</span> 联系我们</h2>
+        <p>如果您对隐私政策有任何疑问，或需要技术支持，请通过以下方式联系：</p>
+        <ul>
+            <li>邮箱：<a href="mailto:jok9580955@gmail.com" style="color: #6c7bff;">jok9580955@gmail.com</a></li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2><span class="emoji">📝</span> 更新记录</h2>
+        <p>本隐私政策最近更新日期：<strong>2026 年 3 月 19 日</strong></p>
+        <p>我们可能会不时更新本页面。建议您定期查看以了解最新信息。</p>
+    </div>
+
+</div>
+
+<div class="footer">
+    <p>睡眠与鼾声记录 v1.0.0 &nbsp;·&nbsp; © 2026 coco chen</p>
+    <p style="margin-top: 6px;">
+        <a href="mailto:jok9580955@gmail.com">联系开发者</a>
+    </p>
+</div>
+
+</body>
+</html>
